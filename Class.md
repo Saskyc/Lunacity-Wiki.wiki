@@ -1,6 +1,12 @@
 ## What is class?
 Class is template to later be created as object, can hold fields, properties & methods.
 
+Definition
+```lua
+accessor class Name:
+end
+```
+
 ## Accessors
 ### Public
 * Can be called from anywhere, no restrictions.
