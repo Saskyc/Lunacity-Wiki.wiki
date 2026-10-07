@@ -8,12 +8,6 @@ Class is template to later be created as object, can hold fields, properties & m
 public class Name:
 end
 ```
-### Private
-* Can only be called in the module?
-```lua
-private class Name:
-end
-```
 ### Internal
 * Can be accessed inside of module currently defined in and modules in same [family](https://github.com/Saskyc/Lunacity-Wiki/wiki/Modules#family-modules).
 * If defined in Sit then Sit.Adipiscing is allowed to use this method.
