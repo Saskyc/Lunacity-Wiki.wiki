@@ -2,7 +2,7 @@
 Modules are scope seperators for classes, field & properties.
 
 # Defining module
-Firstly use the keyword module then name and double dot defining scope, lastly don't forget about end.
+Firstly use the keyword module then name and double dot defining scope, lastly don't forget about end keyword to close the scope.
 ```lua
 module Lorem:
 end
