@@ -22,7 +22,7 @@ Sit => Module
 Amet => Class
 Dolor => Method
 ```
-Defined method Dolor accesses method Dolor firstly through its module, secondly class and then its definition.
+Defined method `Consectetur` (second definition) accesses method `Dolor` firstly through its `module`, secondly `class` and then its definition.
 ```lua
 module Lorem:
 	public class Ipsum:
