@@ -9,7 +9,7 @@ end
 ```
 
 # Communication between modules
-Define module Lorem class Ipsum method Dolor. Then let module Sit class Amet method Consectetur call it.
+Define module `Lorem` class `Ipsum` method `Dolor`. Then let module `Sit` class `Amet` method **`Consectetur`** call defined method in class `Ipsum`.
 ```lua
 module Lorem:
 	public class Ipsum:
