@@ -69,7 +69,7 @@ end
 ```
 
 ## Family modules
-* Adipiscing and Elit are in same family as Sit.
+* Adipiscing and Elit are in family Sit.
 ```lua
 module Sit;
 module Sit.Adipiscing;
