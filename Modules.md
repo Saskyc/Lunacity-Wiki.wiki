@@ -68,3 +68,10 @@ public class Amet:
 end
 ```
 
+## Family modules
+* Adipiscing and Elit are in same family as Sit.
+```lua
+module Sit;
+module Sit.Adipiscing;
+module Sit.Elit;
+```
