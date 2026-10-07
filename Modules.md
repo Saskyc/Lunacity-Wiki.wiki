@@ -1,14 +1,14 @@
-# What are modules?
+## What are modules?
 Modules are scope seperators used to organise classes, field & properties under a shared name.
 
-# Defining module
+## Defining module
 Firstly use the keyword module then name and double dot defining scope, lastly don't forget about end keyword to close the scope.
 ```lua
 module Lorem:
 end
 ```
 
-# Communication between modules
+## Communication between modules
 First definition:
 ```
 Lorem => Module
@@ -40,7 +40,7 @@ module Sit:
 end
 ```
 
-# File based modules
+## File based modules
 File based module is defined once on top of the file and everything under is included in the module.
 * This type of definition doesn't require end keyword to close the scope.
 ```lua
