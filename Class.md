@@ -29,8 +29,8 @@ modulewide class Name:
 end
 ```
 ### Disallowed
-* Disallowed by the runtime, cannot be accessed.
+* This class cannot be accessed from anywhere, but the runtime.
 ```lua
-d isallowed class Name:
+disallowed class Name:
 end
 ```
