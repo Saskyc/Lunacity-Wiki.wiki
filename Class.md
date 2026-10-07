@@ -1,0 +1,34 @@
+## What is class?
+Class is template to later be created as object, can hold fields, properties & methods.
+
+## Accessors
+### Public
+* Can be called from anywhere, no restrictions.
+```lua
+public class Name:
+end
+```
+### Private
+* Can only be called in the module?
+```lua
+private class Name:
+end
+```
+### Internal
+* Can be accessed inside of module currently defined in and modules in same family.
+```lua
+internal class Name:
+end
+```
+### Modulewide
+* Can only be accessed inside of module currently defined in.
+```lua
+modulewide class Name:
+end
+```
+### Disallowed
+* Disallowed by the runtime, cannot be accessed.
+```lua
+d isallowed class Name:
+end
+```
