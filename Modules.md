@@ -1,5 +1,5 @@
 # What are modules?
-Modules are scope seperators for classes, field & properties.
+Modules are scope seperators used to organise classes, field & properties under a shared name.
 
 # Defining module
 Firstly use the keyword module then name and double dot defining scope, lastly don't forget about end keyword to close the scope.
