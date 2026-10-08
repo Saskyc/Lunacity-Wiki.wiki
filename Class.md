@@ -34,7 +34,9 @@ end
 disallowed class Name:
 end
 ```
-## Fields
+***
+## Value storing
+### Fields
 Definition:
 * Lorem has field called Ipsum.
 
@@ -56,7 +58,7 @@ public class Lorem:
 end
 ```
 
-## Properties
+### Properties
 
 Definition:
 ```lua
@@ -90,3 +92,30 @@ public class Lorem:
     end
 end
 ```
+
+
+***
+
+## Inheritance
+### Other classes
+Use the `extends` `targetedClass`
+* class can extend only 1 class.
+* Defaultly classes that do not extend anything extend the base class `Object`
+
+Definition:
+
+```lua
+public class DefiningClass extends TargetedClass:
+end
+```
+
+### Interface
+Use the `implementes` `targetedInterface`
+* Class can inherit any amount of interfaces.
+
+```lua
+public class DefiningClass implements ITargetedInterface:
+end
+```
+
+###
