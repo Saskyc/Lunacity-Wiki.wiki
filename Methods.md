@@ -48,7 +48,7 @@ Creates is special method that allocates targeted class into new object.
 
 Definition
 ```lua
-public static creates TargetedClass Name(args):
+public static method creates TargetedClass Name(args):
 end
 ```
 
