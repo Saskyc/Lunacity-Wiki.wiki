@@ -118,4 +118,10 @@ public class DefiningClass implements ITargetedInterface:
 end
 ```
 
-###
+### Mixxed
+
+```lua
+public class DefiningClass extends TargetedClass implements ITargetedInterface, IAnotherTargetedInterface:
+end
+```
+
