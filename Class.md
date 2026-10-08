@@ -34,3 +34,59 @@ end
 disallowed class Name:
 end
 ```
+## Fields
+Definition:
+* Lorem has field called Ipsum.
+
+```lua
+public class Lorem:
+    public Type Ipsum
+end
+```
+
+Example:
+```lua
+public class Lorem:
+    public int Ipsum
+
+    [Constructor]
+    public static method creates Lorem Ctor(int ipsum):
+        self.Ipsum = ipsum
+    end
+end
+```
+
+## Properties
+
+Definition:
+```lua
+public class Lorem:
+    public Type Dolor:
+        public method returns Type Get():
+            return null
+        end 
+        public method Set(Type value): 
+        end
+    end
+end
+```
+
+Example:
+* Creates Ipsum that can be accessed but only set when allocating Lorem with argument of int.
+
+```lua
+public class Lorem:
+    private int _ipsum
+    public int Ipsum:
+        public method returns int Get():
+            return _ipsum
+        end
+        disallowed method Set(int a): end
+    end
+
+    [Constructor]
+    public static method creates Lorem Ctor(int ipsum):
+        self._ipsum = ipsum
+    end
+end
+```
