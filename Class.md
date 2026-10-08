@@ -112,13 +112,15 @@ end
 ### Interface
 Use the `implementes` `targetedInterface`
 * Class can inherit any amount of interfaces.
+* Seperate multiple interfaces by `,`
 
 ```lua
-public class DefiningClass implements ITargetedInterface:
+public class DefiningClass implements ITargetedInterface, IAnotherTargetedInterface:
 end
 ```
 
 ### Mixxed
+extends is prioritized before implements.
 
 ```lua
 public class DefiningClass extends TargetedClass implements ITargetedInterface, IAnotherTargetedInterface:
